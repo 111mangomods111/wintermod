@@ -6,3 +6,6 @@
 Новогодняя звезда - /give @s winterwonder:festive_star 64
 Тазик оливье - /give @s winterwonder:olivier 10
 тазик салата - /give @s winterwonder:salad_bowl 16
+
+
+спасибо большое ему SHaV3rMa
